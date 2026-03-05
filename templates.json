@@ -1,0 +1,10 @@
+{
+    "phone_lost": {
+        "subject": "URGENT: Phone Stolen - Account Suspension Required",
+        "body": "Dear {provider_name} Support,\n\nI am writing to report that my phone has been stolen. Please suspend the SIM card and block the device immediately.\n\nAccount Details:\nName: {user_name}\nPhone Number: {user_phone}\nIMEI: {user_imei}\n\nPlease confirm once the suspension is active.\n\nRegards,\n{user_name}"
+    },
+    "bank_lost": {
+        "subject": "URGENT: Phone Stolen - Please Secure Account",
+        "body": "Dear {provider_name} Team,\n\nMy mobile device associated with my account has been stolen. I would like to ensure that no unauthorized access to my banking app is possible.\n\nDetails:\nName: {user_name}\nAccount Number: {user_account}\n\nPlease let me know if any further steps are required from my side.\n\nRegards,\n{user_name}"
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "providers": [
+    {
+      "id": "vodafone",
+      "name": "Vodafone UK",
+      "email": "customer.care@vodafone.co.uk",
+      "template": "phone_lost"
+    },
+    {
+      "id": "starling",
+      "name": "Starling Bank",
+      "email": "help@starlingbank.com",
+      "template": "bank_lost"
+    }
+  ]
+}
